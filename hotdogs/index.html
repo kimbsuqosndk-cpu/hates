@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hot Dogs Rorro 🌭</title>
+  <link rel="stylesheet" href="rorro.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        <span class="logo-icon">🌭</span>
+        <span class="logo-text">Hot Dogs <em>Rorro</em></span>
+      </a>
+
+      <!-- Hamburger para móvil -->
+      <button class="nav-toggle" aria-label="Abrir menú" id="menuToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-links">
+          <li><a href="#inicio" class="nav-link">Inicio</a></li>
+          <li><a href="#menu" class="nav-link">Menú</a></li>
+          <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+          <li><a href="#contacto" class="nav-link">Contacto</a></li>
+        </ul>
+        <a href="#menu" class="btn-nav">¡Ordena Ya!</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="inicio">
+    <div class="hero-content">
+      <p class="hero-tag">🔥 Los más sabrosos de la ciudad</p>
+      <h1 class="hero-title">El Hot Dog<br /><span>que te roba</span><br />el corazón</h1>
+      <p class="hero-subtitle">Rellenos al estilo Rorro — con sabor que no olvidas.</p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn-primary">Ver Menú</a>
+        <a href="#nosotros" class="btn-secondary">Conócenos</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hotdog-badge">
+        <span class="badge-emoji">🌭</span>
+        <p>¡Abierto<br/>Hoy!</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BAND DECORATIVA ===== -->
+  <div class="ticker-band" aria-hidden="true">
+    <div class="ticker-inner">
+      <span>🌭 Hot Dogs Rorro</span>
+      <span>🔥 Sabor Único</span>
+      <span>🌭 Frescos Cada Día</span>
+      <span>🧀 Con Extra Queso</span>
+      <span>🌭 Hot Dogs Rorro</span>
+      <span>🔥 Sabor Único</span>
+      <span>🌭 Frescos Cada Día</span>
+      <span>🧀 Con Extra Queso</span>
+    </div>
+  </div>
+
+  <!-- ===== MENÚ ===== -->
+  <section class="menu-section" id="menu">
+    <div class="section-header">
+      <h2 class="section-title">Nuestro Menú</h2>
+      <p class="section-sub">Elige tu favorito — cada uno es un universo de sabor</p>
+    </div>
+    <div class="menu-grid">
+
+      <div class="menu-card">
+        <div class="card-emoji">🌭</div>
+        <h3>El Clásico Rorro</h3>
+        <p>Salchicha, mostaza, catsup y cebolla crujiente. El original de siempre.</p>
+        <span class="card-price">$45</span>
+      </div>
+
+      <div class="menu-card featured">
+        <div class="card-badge">⭐ Favorito</div>
+        <div class="card-emoji">🧀</div>
+        <h3>El Cheesy</h3>
+        <p>Doble queso derretido, tocino y jalapeños. Imposible resistir.</p>
+        <span class="card-price">$65</span>
+      </div>
+
+      <div class="menu-card">
+        <div class="card-emoji">🌶️</div>
+        <h3>El Picosito</h3>
+        <p>Salsa macha, chile toreado y mayonesa de chipotle. ¡A los valientes!</p>
+        <span class="card-price">$60</span>
+      </div>
+
+      <div class="menu-card">
+        <div class="card-emoji">🥑</div>
+        <h3>El Verde</h3>
+        <p>Aguacate, pico de gallo y aderezo ranch. Fresco y delicioso.</p>
+        <span class="card-price">$58</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== NOSOTROS ===== -->
+  <section class="about-section" id="nosotros">
+    <div class="about-inner">
+      <div class="about-text">
+        <h2 class="section-title">¿Quiénes somos?</h2>
+        <p>Hot Dogs Rorro nació de una pasión: hacer el hot dog perfecto. Usamos ingredientes frescos, pan artesanal y recetas propias que hemos perfeccionado con amor.</p>
+        <p>Cada mordida es una experiencia — no solo comida rápida, sino <strong>comida con carácter.</strong></p>
+      </div>
+      <div class="about-stats">
+        <div class="stat">
+          <span class="stat-num">+5K</span>
+          <span class="stat-label">Clientes felices</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">4</span>
+          <span class="stat-label">Sabores únicos</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">100%</span>
+          <span class="stat-label">Ingredientes frescos</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACTO ===== -->
+  <section class="contact-section" id="contacto">
+    <div class="section-header">
+      <h2 class="section-title light">¡Encuéntranos!</h2>
+      <p class="section-sub light">Estamos aquí para consentirte</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <span>📍</span>
+        <h4>Dirección</h4>
+        <p>Av. Principal #123, Col. Centro</p>
+      </div>
+      <div class="contact-card">
+        <span>🕐</span>
+        <h4>Horario</h4>
+        <p>Lun–Dom: 1pm – 10pm</p>
+      </div>
+      <div class="contact-card">
+        <span>📱</span>
+        <h4>WhatsApp</h4>
+        <p>+52 612 000 0000</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <p>© 2025 <strong>Hot Dogs Rorro</strong> — Hecho con 🌭 y mucho amor.</p>
+  </footer>
+
+  <script>
+    // Toggle menú hamburguesa
+    const toggle = document.getElementById('menuToggle');
+    const menu = document.getElementById('navMenu');
+    toggle.addEventListener('click', () => {
+      menu.classList.toggle('open');
+      toggle.classList.toggle('active');
+    });
+    // Cerrar al hacer click en link
+    document.querySelectorAll('.nav-link, .btn-nav').forEach(link => {
+      link.addEventListener('click', () => {
+        menu.classList.remove('open');
+        toggle.classList.remove('active');
+      });
+    });
+  </script>
+
+</body>
+</html>
